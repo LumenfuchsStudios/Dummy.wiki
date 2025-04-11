@@ -1,5 +1,3 @@
-# The Dummy
-
 ![Top-down view of the Dummy standing on a grass floor, directly staring at the viewer.](https://github.com/user-attachments/assets/54834e49-c29d-42c9-a92a-57ab54ac0382)
 
 > "The essence of life and death."
@@ -13,8 +11,7 @@ The Dummy is a hostile [[pseudo-mob]] who stalks players up to several chunks aw
 > [!NOTE]
 > This feature requires the *[[Natural Spawning|Settings#natural-spawning]]* setting to be enabled.
 
-The Dummy's natural spawning is defined by a per-player score; When a player is in a block with light level `7` or below, their score increases by 1 point[^1] per tick spent in darkness; When outside this range, it decreases at the same rate until resetting at 0.
-[^1]: On [[Purity]] scores of `-16` and below, this rate is doubled to 2 points per tick; Other values are unaffected.
+The Dummy's natural spawning is defined by a per-player score; When a player is in a block with light level `7` or below, their score increases by 1 point[⁽¹⁾](#reference) per tick spent in darkness; When outside this range, it decreases at the same rate until resetting at 0.
 
 Upon reaching a score of `4000` or higher, every tick has a chance to spawn an "anchor" entity at a random position in a 32x16x32 box around the player. This "anchor" then begins a series of tests in order to validate a spawn attempt:
 
@@ -69,3 +66,5 @@ The Dummy may also drop one of the following when killed:
 ... [TODO]
 
 ## Reference
+
+[⁽¹⁾](#natural-spawning): On [[Purity]] scores of `-16` and below, this rate is doubled to 2 points per tick; Other values are unaffected.
